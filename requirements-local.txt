@@ -1,0 +1,7 @@
+# Local Windows development only (workaround for Windows Application Control
+# blocking the compiled DLL in `meteorjson==3.13.0`).
+# DO NOT use gradio==6.33.0 on a public URL — its `orjson<=3.13.0` dependency
+# has disclosed Dec 2026 CVEs. Use `requirements.txt` (gradio==6.34.0) for
+# Hugging Face Spaces / Linux deployment.
+
+gradio==6.33.0

@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: kabadiwala-connect
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: DEMO_MODE
+        value: "true"
+      - key: ADMIN_PIN
+        value: "1234"
+      - key: GEMINI_MODEL
+        value: "gemini-3.5-flash-lite"
+      - key: GEMINI_API_KEY
+        sync: false

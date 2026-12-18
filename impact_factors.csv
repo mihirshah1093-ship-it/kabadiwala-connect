@@ -1,0 +1,23 @@
+catalog_id,product_group,approx_kg_recovered,approx_co2e_kg_avoided,label_note,source_name,source_url
+FRG-001,Refrigerator / Cooling Appliance,32.0,68.0,approximate (estimates vary by model and refrigerant recovery),Global E-waste Monitor 2024 (ITU/UNITAR),https://ewastemonitor.info/
+FRG-002,Refrigerator (Double Door),42.0,85.0,approximate (estimates vary by model and refrigerant recovery),Global E-waste Monitor 2024 (ITU/UNITAR),https://ewastemonitor.info/
+FRG-003,Mini Fridge,18.0,38.0,approximate,Global E-waste Monitor 2024 (ITU/UNITAR),https://ewastemonitor.info/
+WSM-001,Washing Machine (Semi-Automatic),24.0,45.0,approximate,CPCB E-Waste Management Rules 2022,https://cpcb.nic.in/
+WSM-002,Washing Machine (Fully Automatic),35.0,62.0,approximate,CPCB E-Waste Management Rules 2022,https://cpcb.nic.in/
+ACP-001,Air Conditioner (Split AC),30.0,75.0,approximate (depends on copper coil and refrigerant recovery),Global E-waste Monitor 2024 (ITU/UNITAR),https://ewastemonitor.info/
+ACP-002,Air Conditioner (Window AC),26.0,64.0,approximate,Global E-waste Monitor 2024 (ITU/UNITAR),https://ewastemonitor.info/
+TVL-001,LED / LCD TV,9.5,24.0,approximate,CPCB E-Waste Management Rules 2022,https://cpcb.nic.in/
+TVL-002,CRT TV (Old Box TV),14.0,30.0,approximate (requires safe CRT lead-glass handling),CPCB E-Waste Management Rules 2022,https://cpcb.nic.in/
+LPT-001,Laptop,1.8,14.5,approximate,U.S. EPA Electronics Stewardship,https://www.epa.gov/recycle/electronics-donation-and-recycling
+DSK-001,Desktop CPU Tower,7.5,28.0,approximate,U.S. EPA Electronics Stewardship,https://www.epa.gov/recycle/electronics-donation-and-recycling
+MNT-001,LED / LCD Computer Monitor,4.2,12.0,approximate,U.S. EPA Electronics Stewardship,https://www.epa.gov/recycle/electronics-donation-and-recycling
+PRT-001,Inkjet / Laser Printer,5.5,15.0,approximate,CPCB E-Waste Management Rules 2022,https://cpcb.nic.in/
+SMP-001,Smartphone,0.16,4.5,approximate (copper gold silver palladium recovery per EPA benchmark),U.S. EPA Electronics Stewardship,https://www.epa.gov/recycle/electronics-donation-and-recycling
+TBL-001,Tablet / iPad,0.42,8.0,approximate,U.S. EPA Electronics Stewardship,https://www.epa.gov/recycle/electronics-donation-and-recycling
+ERB-001,Wireless Earbuds (TWS),0.05,1.2,approximate,Global E-waste Monitor 2024 (ITU/UNITAR),https://ewastemonitor.info/
+UPS-001,UPS / Inverter,8.5,20.0,approximate,CPCB E-Waste Management Rules 2022,https://cpcb.nic.in/
+MWV-001,Microwave Oven,12.0,22.0,approximate,CPCB E-Waste Management Rules 2022,https://cpcb.nic.in/
+DEFAULT_HEAVY,Large / Heavy Appliance (General),20.0,40.0,approximate category average,Global E-waste Monitor 2024 (ITU/UNITAR),https://ewastemonitor.info/
+DEFAULT_MEDIUM,Medium Appliance / IT (General),4.0,11.0,approximate category average,CPCB E-Waste Management Rules 2022,https://cpcb.nic.in/
+DEFAULT_SMALL,Small Electronics / Accessory (General),0.25,2.0,approximate category average,U.S. EPA Electronics Stewardship,https://www.epa.gov/recycle/electronics-donation-and-recycling
+STUDENT_CORNER,Student Corner Reuse Item,0.4,1.5,approximate reuse saving (not e-waste),Global E-waste Monitor 2024 (ITU/UNITAR),https://ewastemonitor.info/
