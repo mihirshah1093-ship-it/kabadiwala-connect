@@ -1,0 +1,99 @@
+catalog_id,name,category,size_class,hazard_flags,wipe_data_needed,default_route_hint,indicative_value_range
+FRG-001,Refrigerator (Single Door),Large Appliances,heavy,refrigerant,No,RECYCLE,DEMO indicative: Rs 1200-4500
+FRG-002,Refrigerator (Double Door),Large Appliances,heavy,refrigerant,No,RECYCLE,DEMO indicative: Rs 2500-8000
+FRG-003,Mini Fridge,Large Appliances,medium,refrigerant,No,RESALE,DEMO indicative: Rs 1000-3500
+WSM-001,Washing Machine (Semi-Automatic),Large Appliances,heavy,none,No,RECYCLE,DEMO indicative: Rs 800-3000
+WSM-002,Washing Machine (Fully Automatic),Large Appliances,heavy,none,No,RESALE,DEMO indicative: Rs 1800-6500
+ACP-001,Air Conditioner (Split AC),Large Appliances,heavy,refrigerant,No,RECYCLE,DEMO indicative: Rs 3000-10000
+ACP-002,Air Conditioner (Window AC),Large Appliances,heavy,refrigerant,No,RECYCLE,DEMO indicative: Rs 2500-7500
+TVL-001,LED / LCD TV,Large Appliances,heavy,none,No,RESALE,DEMO indicative: Rs 1500-7000
+TVL-002,CRT TV (Old Box TV),Large Appliances,heavy,CRT (lead glass),No,RECYCLE,DEMO indicative: Rs 200-800
+GYR-001,Geyser / Water Heater,Large Appliances,heavy,none,No,RECYCLE,DEMO indicative: Rs 500-2000
+CLR-001,Air Cooler (Desert / Tower),Large Appliances,heavy,none,No,RESALE,DEMO indicative: Rs 600-2500
+DSH-001,Dishwasher,Large Appliances,heavy,none,No,RECYCLE,DEMO indicative: Rs 1500-5000
+WPB-001,Water Purifier (RO / UV),Large Appliances,medium,none,No,RECYCLE,DEMO indicative: Rs 500-2200
+MXR-001,Mixer Grinder,Kitchen & Small Appliances,medium,none,No,RESALE,DEMO indicative: Rs 300-1200
+MWV-001,Microwave Oven,Kitchen & Small Appliances,heavy,none,No,RECYCLE,DEMO indicative: Rs 700-3000
+OTR-001,OTG / Toaster Oven,Kitchen & Small Appliances,medium,none,No,RECYCLE,DEMO indicative: Rs 400-1500
+IND-001,Induction Cooktop,Kitchen & Small Appliances,medium,none,No,RESALE,DEMO indicative: Rs 300-1200
+KTL-001,Electric Kettle,Kitchen & Small Appliances,small,none,No,RECYCLE,DEMO indicative: Rs 100-400
+TST-001,Pop-Up Toaster,Kitchen & Small Appliances,small,none,No,RECYCLE,DEMO indicative: Rs 100-450
+RCK-001,Electric Rice Cooker,Kitchen & Small Appliances,medium,none,No,RECYCLE,DEMO indicative: Rs 250-900
+JUC-001,Juicer / Hand Blender,Kitchen & Small Appliances,small,none,No,RECYCLE,DEMO indicative: Rs 150-600
+CFF-001,Coffee Maker,Kitchen & Small Appliances,medium,none,No,RECYCLE,DEMO indicative: Rs 250-1200
+IRN-001,Electric Iron,Kitchen & Small Appliances,small,none,No,RECYCLE,DEMO indicative: Rs 100-400
+FAN-001,Ceiling Fan,Kitchen & Small Appliances,medium,none,No,SCRAP,DEMO indicative: Rs 300-900
+FAN-002,Table / Pedestal Fan,Kitchen & Small Appliances,medium,none,No,RESALE,DEMO indicative: Rs 250-900
+EXF-001,Exhaust Fan,Kitchen & Small Appliances,medium,none,No,SCRAP,DEMO indicative: Rs 150-500
+VAC-001,Vacuum Cleaner,Kitchen & Small Appliances,medium,none,No,RECYCLE,DEMO indicative: Rs 400-1800
+AIR-001,Air Fryer,Kitchen & Small Appliances,medium,none,No,RESALE,DEMO indicative: Rs 600-2500
+LPT-001,Laptop,Computers & IT,medium,lithium battery,Yes,RESALE,DEMO indicative: Rs 2000-18000
+DSK-001,Desktop CPU Tower,Computers & IT,heavy,none,Yes,RESALE,DEMO indicative: Rs 1000-8000
+MNT-001,LED / LCD Computer Monitor,Computers & IT,heavy,none,No,RESALE,DEMO indicative: Rs 800-4000
+MNT-002,CRT Computer Monitor,Computers & IT,heavy,CRT (lead glass),No,RECYCLE,DEMO indicative: Rs 150-600
+PRT-001,Inkjet / Laser Printer,Computers & IT,heavy,none,Yes,RECYCLE,DEMO indicative: Rs 500-3500
+SCN-001,Flatbed Scanner,Computers & IT,medium,none,No,RECYCLE,DEMO indicative: Rs 300-1500
+RTR-001,Wi-Fi Router / Modem,Computers & IT,small,none,Yes,RESALE,DEMO indicative: Rs 200-1000
+HDD-001,Hard Disk Drive (HDD / SSD),Computers & IT,small,none,Yes,RECYCLE,DEMO indicative: Rs 150-1500
+KBD-001,Computer Keyboard,Computers & IT,small,none,No,RESALE,DEMO indicative: Rs 100-600
+MOU-001,Computer Mouse,Computers & IT,small,none,No,RESALE,DEMO indicative: Rs 50-400
+WBC-001,Webcam,Computers & IT,small,none,No,RESALE,DEMO indicative: Rs 100-600
+USB-001,USB Pen Drive / Flash Drive,Computers & IT,small,none,Yes,RECYCLE,DEMO indicative: Rs 30-200
+GPU-001,Graphics Card / Motherboard,Computers & IT,small,none,No,RECYCLE,DEMO indicative: Rs 200-4000
+SMP-001,Smartphone,Phones & Wearables,small,lithium battery,Yes,RESALE,DEMO indicative: Rs 500-15000
+FPH-001,Feature Phone (Keypad Phone),Phones & Wearables,small,lithium battery,Yes,RECYCLE,DEMO indicative: Rs 100-500
+TBL-001,Tablet / iPad,Phones & Wearables,small,lithium battery,Yes,RESALE,DEMO indicative: Rs 800-10000
+ERB-001,Wireless Earbuds (TWS),Phones & Wearables,small,lithium battery,No,RECYCLE,DEMO indicative: Rs 100-1200
+SMW-001,Smartwatch / Fitness Band,Phones & Wearables,small,lithium battery,Yes,RESALE,DEMO indicative: Rs 200-2500
+VRH-001,VR Headset,Phones & Wearables,medium,lithium battery,Yes,RESALE,DEMO indicative: Rs 500-4000
+EPH-001,Wired Earphones / Headphones,Audio & Entertainment,small,none,No,RECYCLE,DEMO indicative: Rs 50-400
+BSP-001,Bluetooth Speaker,Audio & Entertainment,small,lithium battery,No,RESALE,DEMO indicative: Rs 200-1800
+HTR-001,Home Theatre / Soundbar,Audio & Entertainment,heavy,none,No,RESALE,DEMO indicative: Rs 800-4500
+STB-001,Set-Top Box (DTH / Cable),Audio & Entertainment,small,none,No,RECYCLE,DEMO indicative: Rs 100-500
+DVD-001,DVD / Blu-ray Player,Audio & Entertainment,medium,none,No,SCRAP,DEMO indicative: Rs 150-600
+CAM-001,Digital Camera / DSLR,Audio & Entertainment,small,lithium battery,Yes,RESALE,DEMO indicative: Rs 800-12000
+GMS-001,Gaming Console,Audio & Entertainment,medium,none,Yes,RESALE,DEMO indicative: Rs 1500-10000
+RDO-001,FM Radio / Portable Player,Audio & Entertainment,small,none,No,DONATE,DEMO indicative: Rs 100-500
+PRJ-001,Projector,Audio & Entertainment,medium,mercury (tube lights),No,RECYCLE,DEMO indicative: Rs 1000-6000
+RMT-001,TV Remote Control,Remotes & Accessories,small,none,No,RECYCLE,DEMO indicative: Rs 20-100
+RMT-002,AC Remote Control,Remotes & Accessories,small,none,No,RECYCLE,DEMO indicative: Rs 30-150
+RMT-003,Set-Top Box Remote,Remotes & Accessories,small,none,No,RECYCLE,DEMO indicative: Rs 20-100
+CBL-001,USB / Charging / Data Cables,Remotes & Accessories,small,none,No,RECYCLE,DEMO indicative: Rs 20-100
+CBL-002,HDMI / VGA / Power Cords,Remotes & Accessories,small,none,No,RECYCLE,DEMO indicative: Rs 30-150
+HUB-001,USB Hub / Card Reader,Remotes & Accessories,small,none,No,RECYCLE,DEMO indicative: Rs 50-300
+ADP-001,Extension Board / Spike Guard,Remotes & Accessories,small,none,No,RECYCLE,DEMO indicative: Rs 50-250
+UPS-001,UPS (Computer Backup),Lighting & Power,heavy,lithium battery,No,RECYCLE,DEMO indicative: Rs 400-1800
+INV-001,Home Inverter,Lighting & Power,heavy,none,No,RECYCLE,DEMO indicative: Rs 1000-4500
+TBL-002,Fluorescent Tube Light / CFL,Lighting & Power,small,mercury (tube lights),No,RECYCLE,DEMO indicative: Rs 0-30
+LED-001,LED Bulb / Batten Light,Lighting & Power,small,none,No,RECYCLE,DEMO indicative: Rs 10-80
+EML-001,Emergency Light / Solar Lantern,Lighting & Power,small,lithium battery,No,RECYCLE,DEMO indicative: Rs 100-400
+STV-001,Voltage Stabilizer,Lighting & Power,medium,none,No,SCRAP,DEMO indicative: Rs 200-1000
+SRG-001,Smart Plug / Timer Switch,Lighting & Power,small,none,No,RESALE,DEMO indicative: Rs 100-500
+CHG-001,Phone Charger / Wall Adapter,Batteries & Chargers,small,none,No,RECYCLE,DEMO indicative: Rs 30-200
+CHG-002,Laptop Charger / Power Brick,Batteries & Chargers,small,none,No,RECYCLE,DEMO indicative: Rs 100-600
+PWB-001,Power Bank,Batteries & Chargers,small,lithium battery,No,RECYCLE,DEMO indicative: Rs 100-700
+BAT-001,Laptop / Phone Battery (Loose),Batteries & Chargers,small,lithium battery,No,RECYCLE,DEMO indicative: Rs 20-200
+BAT-002,AA / AAA / Coin Cell Batteries,Batteries & Chargers,small,lithium battery,No,RECYCLE,DEMO indicative: Rs 0-20
+BAT-003,UPS / Inverter Lead-Acid Battery,Batteries & Chargers,heavy,none,No,RECYCLE,DEMO indicative: Rs 500-2500
+MLT-001,Digital Multimeter,"Lab, Workshop & Student Electronics",small,none,No,RESALE,DEMO indicative: Rs 150-800
+ARD-001,Arduino / Microcontroller Board,"Lab, Workshop & Student Electronics",small,none,No,DONATE,DEMO indicative: Rs 100-600
+RPI-001,Raspberry Pi / SBC Board,"Lab, Workshop & Student Electronics",small,none,Yes,RESALE,DEMO indicative: Rs 500-3500
+SLD-001,Soldering Iron / Station,"Lab, Workshop & Student Electronics",small,none,No,RECYCLE,DEMO indicative: Rs 100-800
+BRD-001,Breadboard & Jumper Wires Kit,"Lab, Workshop & Student Electronics",small,none,No,DONATE,DEMO indicative: Rs 50-300
+SNS-001,Sensor / Robotics Module Kit,"Lab, Workshop & Student Electronics",small,none,No,DONATE,DEMO indicative: Rs 100-900
+OSC-001,Function Generator / Mini Scope,"Lab, Workshop & Student Electronics",medium,none,No,RESALE,DEMO indicative: Rs 800-5000
+THM-001,Digital Thermometer,Medical & Personal-Care Devices,small,lithium battery,No,RECYCLE,DEMO indicative: Rs 30-150
+BPM-001,Digital BP Monitor,Medical & Personal-Care Devices,small,none,No,RECYCLE,DEMO indicative: Rs 200-1000
+OXM-001,Pulse Oximeter,Medical & Personal-Care Devices,small,lithium battery,No,RECYCLE,DEMO indicative: Rs 50-300
+TRM-001,Electric Trimmer / Shaver,Medical & Personal-Care Devices,small,lithium battery,No,RECYCLE,DEMO indicative: Rs 100-600
+HDR-001,Hair Dryer / Straightener,Medical & Personal-Care Devices,small,none,No,RECYCLE,DEMO indicative: Rs 150-700
+TOY-001,Remote-Control Toy Car / Drone,Toys & Misc,small,lithium battery,No,DONATE,DEMO indicative: Rs 100-900
+TOY-002,Electronic Learning Toy,Toys & Misc,small,none,No,DONATE,DEMO indicative: Rs 100-600
+WSC-001,Digital Weighing Scale,Toys & Misc,medium,lithium battery,No,RECYCLE,DEMO indicative: Rs 150-600
+CLK-001,Digital Alarm Clock,Toys & Misc,small,none,No,DONATE,DEMO indicative: Rs 50-250
+LBC-001,Lab Coat (Chemistry),Student Corner,small,none,No,RESALE,DEMO indicative: Rs 150-500
+LBC-002,Lab Coat (Mechanical),Student Corner,small,none,No,RESALE,DEMO indicative: Rs 150-500
+SGL-001,Safety Goggles,Student Corner,small,none,No,RESALE,DEMO indicative: Rs 50-250
+DRF-001,Mini Drafter,Student Corner,medium,none,No,RESALE,DEMO indicative: Rs 200-800
+SCL-001,Scientific Calculator,Student Corner,small,lithium battery,No,RESALE,DEMO indicative: Rs 250-1200
+EDK-001,Engineering Drawing Kit,Student Corner,small,none,No,RESALE,DEMO indicative: Rs 150-600
